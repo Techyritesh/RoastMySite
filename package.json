@@ -1,0 +1,35 @@
+{
+  "name": "roastmysite",
+  "version": "1.0.0",
+  "description": "RoastMySite is an AI-powered website audit tool that analyzes any URL and reveals SEO issues, conversion leaks, and UX problems. Get a brutally honest website roast with actionable fixes to improve traffic, leads, and sales. Perfect for founders, marketers, agencies, and local businesses.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:37441/git/Techyritesh/RoastMySite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "axios": "^1.13.6",
+    "cheerio": "^1.2.0",
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.1",
+    "@types/node": "^25.3.5",
+    "@types/react": "^19.2.14",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.1",
+    "typescript": "^5.9.3"
+  }
+}
